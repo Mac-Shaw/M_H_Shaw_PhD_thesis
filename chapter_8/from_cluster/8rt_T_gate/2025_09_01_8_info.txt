@@ -1,0 +1,2 @@
+D = 400
+gate = r$\overline{(T^{1/8})}$

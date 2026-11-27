@@ -1,0 +1,2 @@
+D = 400
+gate = r$\overline{\sqrt{T}}_{\mathrm{even}}$
